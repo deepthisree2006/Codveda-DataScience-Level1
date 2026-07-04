@@ -1,0 +1,30 @@
+Exploratory Data Analysis (EDA) Report
+
+Dataset Name: Iris Dataset
+
+1. Total Records: 150
+2. Total Features: 5
+3. Missing Values:
+   - No missing values were found in the dataset.
+
+4. Summary Statistics:
+   - Mean sepal length: 5.84
+   - Mean sepal width: 3.05
+   - Mean petal length: 3.76
+   - Mean petal width: 1.20
+
+5. Visualizations:
+   - Histogram
+   - Box Plot
+   - Scatter Plot
+   - Correlation Matrix
+
+6. Insights:
+   - The dataset is clean and contains no missing values.
+   - Petal length and petal width have a strong positive correlation.
+   - Sepal length also shows a positive relationship with petal length.
+   - The scatter plot clearly separates the three Iris species.
+   - No significant outliers were observed.
+
+Conclusion:
+The Iris dataset is clean and well-structured. Exploratory Data Analysis helped identify the distribution of features, relationships between variables, and important patterns that can be useful for building machine learning models.
